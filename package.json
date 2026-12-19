@@ -63,12 +63,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Algoshred/vibe-plugin-desk-browser.git"
+    "url": "git+https://github.com/BurdenOff/vibe-plugin-desk-browser.git"
   },
   "bugs": {
-    "url": "https://github.com/Algoshred/vibe-plugin-desk-browser/issues"
+    "url": "https://github.com/BurdenOff/vibe-plugin-desk-browser/issues"
   },
-  "homepage": "https://github.com/Algoshred/vibe-plugin-desk-browser#readme",
+  "homepage": "https://github.com/BurdenOff/vibe-plugin-desk-browser#readme",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
