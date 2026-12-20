@@ -1,6 +1,6 @@
 # @vibecontrols/vibe-plugin-desk-browser
 
-The browser provider for BotManor Stewards desks. It gives a Steward a dedicated Chromium profile and drives it with Playwright behind the common desk API of [`@vibecontrols/vibe-plugin-desk`](https://github.com/Algoshred/vibe-plugin-desk).
+The browser provider for BotManor Stewards desks. It gives a Steward a dedicated Chromium profile and drives it with Playwright behind the common desk API of [`@vibecontrols/vibe-plugin-desk`](https://github.com/BurdenOff/vibe-plugin-desk).
 
 Install it next to the desk meta plugin. The meta routes actions here and enforces fencing, idempotency, timeouts, local consent and the kill switch. This plugin does the browsing.
 
