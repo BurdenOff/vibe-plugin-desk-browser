@@ -40,7 +40,7 @@
     "happy-dom": "21.0.4",
     "knip": "^6.44.1",
     "rimraf": "^6.1.4",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@vibecontrols/agent": ">=2026.1125.1"
