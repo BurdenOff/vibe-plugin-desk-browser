@@ -34,9 +34,8 @@
     "playwright-core": "1.65.1"
   },
   "devDependencies": {
-    "@burdenoff/toolchain": "2026.1224.6",
+    "@burdenoff/toolchain": "2026.1226.2",
     "@types/bun": "^1.5.0",
-    "eslint": "^9.39.5",
     "happy-dom": "21.0.4",
     "knip": "^6.49.0",
     "rimraf": "^6.1.4",
@@ -82,5 +81,20 @@
   ],
   "overrides": {
     "cross-spawn": "^7.1.2"
+  },
+  "boff": {
+    "lint": {
+      "profile": "node",
+      "rules": {
+        "no-unassigned-vars": "error",
+        "no-useless-assignment": "error",
+        "preserve-caught-error": [
+          "error",
+          {
+            "requireCatchParameter": false
+          }
+        ]
+      }
+    }
   }
 }
